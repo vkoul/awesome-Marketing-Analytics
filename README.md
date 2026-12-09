@@ -88,7 +88,7 @@ _(Coming soon – drop suggestions via Issues or PRs!)_
 ---
 
 ## 🧑‍💻 Tutorials
-_(Coming soon – feel free to contribute!)_
+- [ ] [GA4 campaign tracking lab](https://gist.github.com/rrishijain/f4d9c74d87cd46560394e1798bfd7413) – Free 15-minute exercise on UTM tags, session sign-up rates, and a fictional traffic dataset.
 
 ---
 
